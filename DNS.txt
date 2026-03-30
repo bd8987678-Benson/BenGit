@@ -1,0 +1,2 @@
+What is the use of DNS?
+DNS converts website name or domain name into ip address
